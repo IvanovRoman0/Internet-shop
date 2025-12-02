@@ -1,0 +1,6 @@
+@Internet_shopAPI_HostAddress = http://localhost:5134
+
+GET {{Internet_shopAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
